@@ -33,3 +33,29 @@ The system shall allow the administrator to add, view, update and delete student
 
 1.10 View Issued Books
 The system shall allow the administrator to view details of issued and returned books.
+
+2. NON-FUNCTIONAL REQUIREMENTS
+
+2.1 Security
+The system should ensure that only authorized users can access the library management system.
+
+2.2 Usability
+The system should have a simple and user-friendly interface.
+
+2.3 Performance
+The system should respond quickly to user requests and operations.
+
+2.4 Reliability
+The system should maintain accurate and consistent book and student records.
+
+2.5 Scalability
+The system should be capable of handling an increasing number of users and books.
+
+2.6 Availability
+The system should be available to authorized users whenever required.
+
+2.7 Maintainability
+The system should be easy to modify, update and maintain.
+
+2.8 Data Integrity
+The system should prevent incorrect or duplicate records and maintain accurate information.
