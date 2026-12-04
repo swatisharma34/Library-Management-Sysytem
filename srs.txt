@@ -1,0 +1,35 @@
+SOFTWARE REQUIREMENT SPECIFICATION (SRS)
+
+PROJECT NAME: LIBRARY MANAGEMENT SYSTEM
+
+1. FUNCTIONAL REQUIREMENTS
+
+1.1 User Login
+The system shall allow authorized users to log in using their username and password.
+
+1.2 Add Books
+The system shall allow the administrator to add new books with details such as title, author, book ID and quantity.
+
+1.3 View Books
+The system shall allow users to view the list of available books.
+
+1.4 Update Books
+The system shall allow the administrator to update existing book information.
+
+1.5 Delete Books
+The system shall allow the administrator to delete book records.
+
+1.6 Search Books
+The system shall allow users to search books by title, author or book ID.
+
+1.7 Issue Books
+The system shall allow the administrator to issue books to registered students.
+
+1.8 Return Books
+The system shall allow the administrator to record returned books.
+
+1.9 Student Management
+The system shall allow the administrator to add, view, update and delete student records.
+
+1.10 View Issued Books
+The system shall allow the administrator to view details of issued and returned books.
